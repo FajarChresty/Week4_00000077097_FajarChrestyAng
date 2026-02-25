@@ -1,0 +1,20 @@
+[
+    {
+      "id": 1,
+      "title": "Ducati Panigale V4",
+      "description": "The peak of Italian engineering and performance.",
+      "category": "Sport"
+    },
+    {
+      "id": 2,
+      "title": "Kawasaki Ninja H2",
+      "description": "Supercharged power for ultimate speed.",
+      "category": "Supercharged"
+    },
+    {
+      "id": 3,
+      "title": "Yamaha R1M",
+      "description": "Track-focused precision and electronics.",
+      "category": "Racing"
+    }
+  ]
